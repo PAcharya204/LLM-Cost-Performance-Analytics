@@ -54,7 +54,7 @@ The findings indicate that different models have different strengths, and model 
 
 ## Dashboard Preview
 
-![Power BI Dashboard](screenshots/dashboard_overview.png)
+![Power BI Dashboard](dashboard_overview.png)
 
 ## Limitations
 
